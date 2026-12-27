@@ -1,20 +1,20 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+![SahaayFix home page](banner.png)
 
-# Run and deploy your AI Studio app
+# SahaayFix
 
-This contains everything you need to run your app locally.
+A local services booking website for home, farm, construction and vehicle help around Gokak and Belagavi.
 
-View your app in AI Studio: https://ai.studio/apps/80002d58-7d1c-488a-8708-609197601384
+## Features
+- Book local service partners
+- Partner "I'm on the way" location tracking
+- WhatsApp contact
+- English, Kannada and Hindi
+- Partner and admin panels
 
-## Run Locally
+## Built with
+React, TypeScript, Vite and Firebase
 
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Run locally
+1. Install Node.js
+2. Run `npm install`
+3. Run `npm run dev`
